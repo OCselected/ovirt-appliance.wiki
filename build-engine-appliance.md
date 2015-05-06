@@ -60,14 +60,14 @@
   # vim imagefactory/imgfac/Version.py
   ```
 
-### 制作Appliance
+* 制作Appliance
 
 > ######注意
 > 制作过程自动化完成，最终生成.ova文件
 
-```
-# make
-```
+  ```
+  # make
+  ```
 
 ### 定制化
 
