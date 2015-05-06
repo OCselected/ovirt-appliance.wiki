@@ -57,7 +57,7 @@
 * 设置imgfac版本
 
   ```
-  # vim imagefactory/imgfac/Version.py
+  # echo 'VERSION="1.1.7"' > imagefactory/imgfac/Version.py
   ```
 
 * 制作Appliance
