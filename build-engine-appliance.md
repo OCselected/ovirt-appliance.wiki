@@ -102,14 +102,14 @@
    VM_DISK ?= $(shell expr 20 \* 1024)
    ```
 
- * 修改模板内存大小
+ * 修改内存大小
 
    ```
    # vim Makefile
    OVA_RAM ?= 16384
    ```
 
- * 修改模板CPU数量
+ * 修改CPU数量
 
    ```
    # vim Makefile
