@@ -73,8 +73,8 @@
 
    ```
    # vim ovirt-engine-appliance.ks
-   url ...
-   repo ...
+   url --url=系统安装源URL
+   repo --name=YUM源名称 --baseurl=YUM源URL
    ```
 
  * 增加软件包
@@ -83,9 +83,12 @@
    # vim ovirt-engine-appliance.ks
    %packages --ignoremissing
    ...
-   *PACKAGE NAME*
+   增加的软件包名
    %end
    ```
+   
+   > ######注意
+   > 此处增加软件包后需要增加一个repo，该repo对应的YUM源中要包含所增加的软件包
 
 * 制作过程虚拟机参数修改
 
