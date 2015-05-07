@@ -23,7 +23,7 @@
  * 安装依赖包
 
    ```
-   # yum install -y lorax pykickstart virt-install libguestfs-tools imagefactory
+   # yum install -y lorax pykickstart virt-install libguestfs-tools imagefactory oz
    ```
 
  * 设置SELinux模式
