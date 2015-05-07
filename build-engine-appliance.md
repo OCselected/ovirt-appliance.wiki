@@ -2,11 +2,11 @@
 
 ### 环境准备
 
-需要准备一台能够连接互联网的机器（需要开启CPU虚拟化支持），内存需要大于5G，磁盘可用空间大于10G；准备Fedora20的安装介质。
+需要准备一台能够连接互联网的机器（需要开启CPU虚拟化支持），内存需要大于5G，磁盘可用空间大于10G；准备CentOS7的安装介质。
 
 * 搭建制作环境
 
- * 安装Fedora20系统
+ * 安装CentOS系统
 
  * 配置系统软件源
 
@@ -17,7 +17,7 @@
  * 安装系统工具包
 
    ```
-   # yum -y install net-tools git
+   # yum -y install net-tools git qemu-system-x86
    ```
 
  * 安装依赖包
@@ -33,13 +33,6 @@
    # sed -i "s/^SELINUX.*/SELINUX=permissive/g" /etc/sysconfig/selinux
    ```
 
- * 清空防火墙规则
-
-   ```
-   # iptables -F
-   # service iptables save
-   ```
-
 ### 制作Appliance
 
 * clone项目到本地
@@ -47,18 +40,12 @@
   ```
   # mkdir /appliance
   # cd /appliance
-  # git clone git://gerrit.ovirt.org/ovirt-appliance
+  # git clone https://github.com/OCselected/ovirt-appliance.git
   # cd ovirt-appliance
-  # git checkout ovirt-3.5
-  # git submodule update --init
   # cd engine-appliance
   ```
-
-* 设置imgfac版本
-
-  ```
-  # echo 'VERSION="1.1.7"' > imagefactory/imgfac/Version.py
-  ```
+  > ######注意
+  > 此处需要修改下ovirt-engine-appliance.ks文件中的YUM源配置，建议使用本地CentOS7做为安装源（速度较快）
 
 * 制作Appliance
 
