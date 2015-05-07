@@ -25,6 +25,8 @@
    ```
    # yum install -y lorax pykickstart virt-install libguestfs-tools imagefactory oz
    ```
+   > ######注意
+   > libguestfs-tools-c包需要大于等于1.26.10-1版本（CentOS7.1.1503）
 
  * 设置SELinux模式
 
