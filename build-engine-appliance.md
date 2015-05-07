@@ -95,14 +95,14 @@
 
    ```
    # vim Makefile
-   VM_DISK ?= $(shell expr 20 \* 1024)
+   VM_DISK ?= 10000
    ```
 
  * 修改内存大小
 
    ```
    # vim image-tools/anaconda_install
-   VM_RAM=${6:-4096}
+   VM_RAM=${6:-2048}
    ```
 
 * 模板参数修改
@@ -111,7 +111,7 @@
 
    ```
    # vim Makefile
-   VM_DISK ?= $(shell expr 20 \* 1024)
+   VM_DISK ?= 10000
    ```
 
  * 修改内存大小
