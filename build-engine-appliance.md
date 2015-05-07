@@ -8,7 +8,7 @@
 
  * 内存大于8G
 
- * 磁盘可用空间大于100G 
+ * 磁盘可用空间大于500G 
 
 * CentOS7系统安装介质
 
@@ -16,11 +16,22 @@
 
 * 安装CentOS系统
 
+* 配置网络（DNS解析）
+
 * 配置系统软件源
 
   ```
   # yum -y install http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
   ```
+  > ######注意
+  > 此处需要配置CentOS7.1.1503版本YUM源
+  > ```
+  > # vim /etc/yum.repos.d/centos.repo
+  > [centos-7.1.1503]
+  > name=centos-7.1.1503
+  > baseurl=http://mirror.centos.org/centos/7.1.1503/os/x86_64/
+  > gpgcheck=0
+  > ```
 
 * 安装系统工具包
 
