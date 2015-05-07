@@ -11,7 +11,7 @@
  * 配置系统软件源
 
    ```
-   # yum -y install http://dl.fedoraproject.org/pub/epel/epel-release-latest-6.noarch.rpm
+   # yum -y install http://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
    ```
 
  * 安装系统工具包
