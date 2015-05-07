@@ -17,7 +17,7 @@
  * 安装系统工具包
 
    ```
-   # yum -y install net-tools vim git
+   # yum -y install net-tools git
    ```
 
  * 安装依赖包
