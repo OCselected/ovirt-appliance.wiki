@@ -119,13 +119,6 @@
 
 * 模板参数修改
 
- * 修改磁盘大小
-
-   ```
-   # vim Makefile
-   VM_DISK ?= $(shell expr 10 \* 1024)
-   ```
-
  * 修改内存大小
 
    ```
@@ -139,3 +132,12 @@
    # vim Makefile
    OVA_CPUS ?= 2
    ```
+
+  > ######注意
+  > 在整个制作流程完成后，如果指修改模板参数，可通过以下命令使用已存在的qcow2磁盘文件制作ova文件。
+  > ```
+  > # cd /ovirt-appliance/engine-appliance/
+  > # export PYTHONPATH="/ovirt-appliance/engine-appliance/imagefactory/"
+  > # if [ -e ovirt-engine-appliance.ova ]; then mv ovirt-engine-appliance.ova{,.bak};fi 
+  > # python scripts/create_ova.py -m 2048 -c 2 ovirt-engine-appliance.qcow2 ovirt-engine-appliance.ova
+  > ```
