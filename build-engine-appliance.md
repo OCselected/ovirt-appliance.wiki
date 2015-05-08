@@ -107,7 +107,7 @@
 
    ```
    # vim Makefile
-   VM_DISK ?= 10000
+   VM_DISK ?= $(shell expr 10 \* 1024)
    ```
 
  * 修改内存大小
@@ -123,19 +123,19 @@
 
    ```
    # vim Makefile
-   VM_DISK ?= 10000
+   VM_DISK ?= $(shell expr 10 \* 1024)
    ```
 
  * 修改内存大小
 
    ```
    # vim Makefile
-   OVA_RAM ?= 16384
+   OVA_RAM ?= 4096
    ```
 
  * 修改CPU数量
 
    ```
    # vim Makefile
-   OVA_CPUS ?= 4
+   OVA_CPUS ?= 2
    ```
