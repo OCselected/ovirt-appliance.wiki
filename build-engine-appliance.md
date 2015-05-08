@@ -134,7 +134,7 @@
    ```
 
   > ######注意
-  > 在整个制作流程完成后，如果指修改模板参数，可通过以下命令使用已存在的qcow2磁盘文件制作ova文件。
+  > 在整个制作流程完成后，如果只修改模板参数，可通过以下命令使用已存在的qcow2磁盘文件制作ova文件。
   > ```
   > # cd /ovirt-appliance/engine-appliance/
   > # export PYTHONPATH="/ovirt-appliance/engine-appliance/imagefactory/"
