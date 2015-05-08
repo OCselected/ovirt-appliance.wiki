@@ -36,16 +36,17 @@
 * 安装系统工具包
 
   ```
-  # yum -y install net-tools git qemu-system-x86
+  # yum -y install net-tools git
   ```
 
 * 安装依赖包
 
   ```
-  # yum install -y lorax pykickstart virt-install libguestfs-tools imagefactory oz
+  # yum install -y lorax pykickstart virt-install libguestfs-tools imagefactory oz qemu qemu-system-x86
   ```
   > ######注意
   > libguestfs-tools-c包需要大于等于1.26.10-1版本（CentOS7.1.1503）
+  > qemu包需要大于等于2.0.0版本(EPEL7)
 
 * 设置SELinux模式
 
